@@ -1,0 +1,259 @@
+/* Phone & tablet only — desktop layout (1024px+) is unchanged */
+
+@media (max-width: 1023px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  .container {
+    width: min(1160px, calc(100% - 24px));
+  }
+
+  .header {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .header-inner {
+    padding: 10px 0;
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+
+  .brand {
+    max-width: calc(100% - 56px);
+  }
+
+  .nav-panel {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nav-links a {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+  }
+
+  .lang button {
+    min-height: 48px;
+  }
+
+  .section {
+    padding: clamp(28px, 5vw, 48px) 0;
+  }
+
+  .hero-section {
+    padding-top: clamp(16px, 3vw, 28px);
+  }
+
+  .hero-banner {
+    border-radius: 22px;
+  }
+
+  .hero-grid {
+    padding: clamp(18px, 4vw, 28px);
+    gap: 18px;
+  }
+
+  .hero-logo {
+    width: min(300px, 78vw);
+    max-height: min(280px, 48vh);
+  }
+
+  .cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cta-row .btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .about-aside > .card + .card {
+    margin-top: 22px;
+  }
+
+  .about-aside .cta-row .btn,
+  .product-actions .btn,
+  .card-body .cta-row .btn {
+    width: 100%;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .icon-row {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .footer {
+    padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .footer-links {
+    width: 100%;
+  }
+
+  .buy-row {
+    grid-template-columns: 1fr;
+  }
+
+  .loc {
+    width: 100%;
+  }
+}
+
+/* Phones */
+@media (max-width: 767px) {
+  .hero-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .hero-visual {
+    order: -1;
+    padding-bottom: 4px;
+  }
+
+  .hero-logo {
+    width: min(260px, 82vw);
+    max-height: min(240px, 42vh);
+  }
+
+  h1 {
+    font-size: clamp(24px, 6.8vw, 34px);
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .stat span {
+    margin-top: 0;
+    text-align: right;
+  }
+
+  .about-section .two-col {
+    gap: 22px;
+  }
+
+  .about-aside > .card + .card {
+    margin-top: 18px;
+  }
+
+  .compat-grid {
+    margin-top: 18px;
+  }
+
+  h1.compat-heading {
+    font-size: clamp(22px, 5.5vw, 28px);
+    word-spacing: 0.14em;
+  }
+}
+
+/* Small phones */
+@media (max-width: 399px) {
+  .container {
+    width: min(1160px, calc(100% - 20px));
+  }
+
+  .brand-wordmark {
+    font-size: 17px;
+    line-height: 1.35;
+    max-width: calc(100vw - 64px);
+    white-space: normal;
+  }
+
+  .hero-banner {
+    border-radius: 18px;
+  }
+
+  .hero-grid {
+    padding: 16px 14px;
+  }
+
+  .card-body {
+    padding: 16px;
+  }
+
+  .kicker {
+    font-size: 10px;
+    padding: 7px 10px;
+  }
+}
+
+/* Tablets */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .container {
+    width: min(1160px, calc(100% - 40px));
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.08fr 0.92fr;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .hero-logo {
+    width: min(340px, 36vw);
+    max-height: min(320px, 44vh);
+  }
+
+  .stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cta-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .cta-row .btn {
+    width: auto;
+    flex: 1 1 auto;
+    min-width: 140px;
+  }
+
+  .about-section .two-col {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 22px;
+    align-items: start;
+  }
+
+  .about-aside > .card + .card {
+    margin-top: 28px;
+  }
+
+  #contact .two-col {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    align-items: start;
+  }
+
+  .buy-duo {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
